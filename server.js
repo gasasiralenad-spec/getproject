@@ -35,7 +35,7 @@ app.post("/register", async (req, res) => {
     });
 });
 
-// LOGIN
+// LOGIN 
 app.post("/login", (req, res) => {
     const { email, password } = req.body;
 
